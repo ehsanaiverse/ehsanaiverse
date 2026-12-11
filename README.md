@@ -95,32 +95,16 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/ehsanaiverse/PROJECT-1-REPO"><img src="assets/project1.png" alt="Project 1" width="100%" /></a>
+    <td align="center" width="50%">
+      <a href="https://github.com/ehsanaiverse/CareerCopilot_AI"><img src="https://raw.githubusercontent.com/ehsanaiverse/CareerCopilot_AI/main/docs/screenshots/home.png" alt="CareerCopilot AI" width="100%" /></a>
       <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-1-REPO"><b>Project 1 Name</b></a>
+      <a href="https://github.com/ehsanaiverse/CareerCopilot_AI"><b>CareerCopilot AI</b></a>
+      ·
+      <a href="https://careercopilot-ai-1kc3.onrender.com">Live Demo</a>
       <br />
-      <sub>One-line summary of the project</sub>
+      <sub>AI career platform — resume parsing, ATS scoring, job matching, career planning &amp; interview prep</sub>
       <br />
-      <sub>Key features or tech used</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/ehsanaiverse/PROJECT-2-REPO"><img src="assets/project2.png" alt="Project 2" width="100%" /></a>
-      <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-2-REPO"><b>Project 2 Name</b></a>
-      <br />
-      <sub>One-line summary of the project</sub>
-      <br />
-      <sub>Key features or tech used</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/ehsanaiverse/PROJECT-3-REPO"><img src="assets/project3.png" alt="Project 3" width="100%" /></a>
-      <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-3-REPO"><b>Project 3 Name</b></a>
-      <br />
-      <sub>One-line summary of the project</sub>
-      <br />
-      <sub>Key features or tech used</sub>
+      <sub>LangGraph · LangChain · FastAPI · Docker · BYOK (Gemini, OpenAI, Groq, DeepSeek, Qwen) · CI/CD on Render</sub>
     </td>
   </tr>
 </table>
