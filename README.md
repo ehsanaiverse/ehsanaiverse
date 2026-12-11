@@ -1,5 +1,3 @@
-<code><a href="https://github.com/ehsanaiverse">ehsanaiverse</a>/<a href="https://github.com/ehsanaiverse/ehsanaiverse/blob/main/README.md">README.md</a></code>
-
 <p align="center">
   <img src="assets/header.svg" alt="Ehsan Ullah · AI Engineer · Agentic AI · GenAI · LLM Apps" width="100%" />
 </p>
