@@ -3,32 +3,34 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/ehsanaiverse"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-374151?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
-  <a href="https://huggingface.co/YOUR-HF-USERNAME"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://discord.com/users/YOUR-DISCORD-ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://instagram.com/YOUR-INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://huggingface.co/ehsanaiverse"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="mailto:ehsanullah.contact@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://discord.com/users/ehsanaiverse"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://instagram.com/ehsanaiverse"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🤖 I build **multi-agent systems** and **AI automation workflows** with LangGraph, LangChain and Google ADK
-- 🧠 I work on **RAG pipelines** (vector and vectorless), tool calling, structured outputs and fine-tuning with **LoRA / QLoRA**
-- ⚙️ I ship production backends with **FastAPI, PostgreSQL, Redis, Docker and AWS**
-- 💼 Open to **freelance and remote AI engineering** work
+- I build **multi-agent systems** and **AI automation workflows** with LangGraph, LangChain and Google ADK
+- I work on **RAG pipelines** (vector and vectorless), tool calling, structured outputs and fine-tuning with **LoRA / QLoRA**
+- I ship production backends with **FastAPI, PostgreSQL, Redis, Docker and AWS**
+- Open to **freelance and remote AI engineering** work
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Agentic AI**
 
@@ -89,14 +91,14 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/ehsanaiverse/PROJECT-1-REPO"><img src="assets/project1.png" alt="Project 1" width="100%" /></a>
       <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-1-REPO"><b>🤖 Project 1 Name</b></a>
+      <a href="https://github.com/ehsanaiverse/PROJECT-1-REPO"><b>Project 1 Name</b></a>
       <br />
       <sub>One-line summary of the project</sub>
       <br />
@@ -105,7 +107,7 @@
     <td align="center" width="33%">
       <a href="https://github.com/ehsanaiverse/PROJECT-2-REPO"><img src="assets/project2.png" alt="Project 2" width="100%" /></a>
       <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-2-REPO"><b>💼 Project 2 Name</b></a>
+      <a href="https://github.com/ehsanaiverse/PROJECT-2-REPO"><b>Project 2 Name</b></a>
       <br />
       <sub>One-line summary of the project</sub>
       <br />
@@ -114,7 +116,7 @@
     <td align="center" width="33%">
       <a href="https://github.com/ehsanaiverse/PROJECT-3-REPO"><img src="assets/project3.png" alt="Project 3" width="100%" /></a>
       <br />
-      <a href="https://github.com/ehsanaiverse/PROJECT-3-REPO"><b>🔭 Project 3 Name</b></a>
+      <a href="https://github.com/ehsanaiverse/PROJECT-3-REPO"><b>Project 3 Name</b></a>
       <br />
       <sub>One-line summary of the project</sub>
       <br />
@@ -125,15 +127,15 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ehsanaiverse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=ehsanaiverse&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ehsanaiverse&theme=tokyonight" alt="Contribution graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ehsanaiverse&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ehsanaiverse&theme=tokyonight" alt="GitHub stats" height="170" />
+  <img src="https://streak-stats.demolab.com?user=ehsanaiverse&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170" />
 </p>
 
 ---
