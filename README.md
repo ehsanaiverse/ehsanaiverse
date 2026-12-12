@@ -106,6 +106,15 @@
       <br />
       <sub>LangGraph · LangChain · FastAPI · Docker · BYOK (Gemini, OpenAI, Groq, DeepSeek, Qwen) · CI/CD on Render</sub>
     </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ehsanaiverse/social-media-auto-poster"><img src="https://raw.githubusercontent.com/ehsanaiverse/social-media-auto-poster/main/docs/screenshots/dashboard-home.png" alt="Social Media Auto-Poster" width="100%" /></a>
+      <br />
+      <a href="https://github.com/ehsanaiverse/social-media-auto-poster"><b>Social Media Auto-Poster</b></a>
+      <br />
+      <sub>Local-first publishing automation — folder-driven posts to LinkedIn, Instagram &amp; Facebook via official APIs, with scheduling, AI caption help and crash-safe, simulated-by-default runs</sub>
+      <br />
+      <sub>Python · LangGraph · FastAPI · React · TypeScript · SQLite · Windows Task Scheduler</sub>
+    </td>
   </tr>
 </table>
 
